@@ -1,0 +1,18 @@
+statut: brouillon
+# Effectif PRÉSENT ce mois (après arrivées et départs déjà décidés), par niveau
+operateurs:              {n1: 10, n2: 10, n3: 15}     # valeurs de janvier, à confirmer
+operateurs_en_formation: {n1: 0, n2: 0, n3: 0}            # comptés à 30 % dans leur nouveau niveau
+techniciens_encadrement: {n1: 2, n2: 2, n3: 0}       # valeurs de janvier, à confirmer
+techniciens_rd:          {n1: 1, n2: 1, n3: 0}       # budget R&D 15 k€
+commerciaux:             {n1: 1, n2: 1, n3: 0}
+mouvements: []           # - {type: recrutement, categorie: operateur, niveau: 1, nombre: 5}
+heures_supplementaires_pct: 0
+interimaires: 0
+chomage_partiel_pct: 0
+salaires: {operateur: null, technicien: null, commercial: null}
+budget_ce_pct: null
+hygiene_securite:        # obligatoires avant fin mars
+  - {action: "Document Unique", cible: personnel}
+  - {action: "Visite médicale", cible: personnel}
+  - {action: "Plan d'évacuation incendie", cible: personnel}
+notes: null

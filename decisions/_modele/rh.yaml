@@ -1,0 +1,15 @@
+statut: brouillon
+# Effectif PRÉSENT ce mois (après arrivées et départs déjà décidés), par niveau
+operateurs:              {n1: null, n2: null, n3: null}
+operateurs_en_formation: {n1: 0, n2: 0, n3: 0}            # comptés à 30 % dans leur nouveau niveau
+techniciens_encadrement: {n1: null, n2: null, n3: null}
+techniciens_rd:          {n1: null, n2: null, n3: null}
+commerciaux:             {n1: null, n2: null, n3: null}
+mouvements: []           # - {type: recrutement, categorie: operateur, niveau: 1, nombre: 5}
+heures_supplementaires_pct: 0
+interimaires: 0
+chomage_partiel_pct: 0
+salaires: {operateur: null, technicien: null, commercial: null}
+budget_ce_pct: null
+hygiene_securite: []     # - {action: "Document Unique", cible: personnel}
+notes: null

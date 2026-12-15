@@ -1,0 +1,10 @@
+# Direction générale — décisions du mois. Laissez null ce qui ne s'applique pas.
+statut: brouillon            # brouillon | valide
+positionnement:              # ex. "entrée de gamme, prix bas" / "haut de gamme, qualité"
+  Eos: null
+  Orion: null
+  Cronos: null
+objectifs_du_mois: []        # ex. ["taux de livraison 100 %", "résultat du mois ≥ 0"]
+arbitrages: []               # ex. ["pub Cronos réduite à 5 k€ pour financer le brevet"]
+valeurs_rse: null            # ex. "entreprise engagée environnement" (vérifié contre les choix fournisseurs et Progrès)
+notes: null

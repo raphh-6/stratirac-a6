@@ -1,0 +1,6 @@
+statut: brouillon
+rd: []                   # - {produit: Eos, theme: matiere, budget: 5000}
+propriete_industrielle: []   # - {produit: Eos, theme: matiere, decision: brevet}   (brevet | exploitation | rien)
+qualite: []              # - {action: "Analyse de la valeur", produit: Eos}
+environnement: []        # - {action: "Campagne d'affichage"}
+notes: null

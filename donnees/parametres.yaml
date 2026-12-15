@@ -1,0 +1,158 @@
+# Paramètres du jeu StratiRAC « Drone », relevés dans les guides (dossiers 0 à 4).
+# Ne modifiez ce fichier que si l'animateur change une règle. Les décisions du mois vont dans decisions/mois-XX/.
+
+produits:
+  # temps en heures par produit ; niveau = qualification minimale des opérateurs ; matières en kg par produit
+  Eos:    {niveau: 1, temps_h: 1.0,  composants_kg: 1, polymere_kg: 0.5, cv_process: 10,  cv_emballage: 2,  cv_environnement: 5,  rebuts_pct: 2, retours_pct: 0.5, prix_store: 85,   lancement: "déjà vendu (Store) ; Web dès février, Export dès avril"}
+  Orion:  {niveau: 3, temps_h: 10.0, composants_kg: 5, polymere_kg: 8,   cv_process: 400, cv_emballage: 80, cv_environnement: 50, rebuts_pct: 6, retours_pct: 2,   prix_store: 1300, lancement: "Store ; Export dès avril ; jamais sur le Web"}
+  Cronos: {niveau: 1, temps_h: 2.5,  composants_kg: 2, polymere_kg: 2,   cv_process: 25,  cv_emballage: 5,  cv_environnement: 15, rebuts_pct: 5, retours_pct: 1,   prix_store: 200,  lancement: "premières ventes en mars, surtout Web"}
+  Atlas:  {niveau: 2, temps_h: 5.0,  composants_kg: 3, polymere_kg: 4,   cv_process: 120, cv_emballage: 50, cv_environnement: 25, rebuts_pct: 4, retours_pct: 1.5, prix_store: 500,  lancement: "à partir de juin sur les trois marchés"}
+
+capacite:
+  heures_par_operateur: 150
+  encadrement_par_technicien: {n1: 10, n2: 15, n3: 20}   # opérateurs encadrés par technicien
+  postes_par_machine: 20                                   # à 100 % de disponibilité
+  allure_min_pct: 80
+  allure_max_pct: 100
+  allure_reference_pct: 85
+  heures_sup_max_pct: 30          # du temps net de production
+  chomage_partiel_max_pct: 70
+  budget_rd_par_technicien: {n1: 5000, n2: 10000, n3: 20000}
+  # Temps net ≈ (temps d'ouverture − temps induit) × allure. Temps induit = qualité + H&S + maintenance + pannes + absences.
+
+delais:
+  recrutement_arrivee: {operateur: 1, technicien: 2, commercial: 3}    # mois après la décision
+  licenciement_depart: {operateur: 1, technicien: 2, commercial: 1}
+  machine_livraison_paiement: 2
+  etude_marche_livraison: 1
+  matieres_livraison_min: 1        # jamais le mois de la commande
+  formation_efficacite_1er_mois_pct: 30
+  promotion_efficacite_pct: [50, 75, 100]
+  recrutement_efficacite_1er_mois_pct: 80
+
+limites_par_mois:
+  actions_qualite: 3
+  actions_environnement: 3
+  actions_maintenance: 3
+  actions_hygiene_securite: 5      # 5 selon les Règles RH, 3 selon le Guide RH : à confirmer avec l'animateur
+  rd_themes_par_produit: 1
+
+couts:
+  brevet: 30000                    # immobilisé, amorti sur 10 ans
+  penalite_retours_pct: 30
+  taxe_environnement_trimestre: 20000
+  taxe_environnement_mois_paiement: [1, 4, 7, 10]
+  majoration_heures_sup_pct: 25
+  minoration_chomage_partiel_pct: 50
+  majoration_interimaires_pct: 50
+  salaires_minimum: {operateur: 1300, technicien: 1800, commercial: 1400}
+  indice_remuneration: {n1: 100, n2: 110, n3: 120}
+  climat_social_greve_sous_pct: 50
+  endettement_max_pct: 100
+
+rd:
+  cout_par_theme: {Eos: 10000, Orion: 30000, Cronos: 15000}
+  themes: [matiere, process, emballage]
+  gains:
+    Eos:    {matiere: "MP1 −15 %", process: "CV process −10 % et temps −10 %", emballage: "emballage −20 %"}
+    Orion:  {matiere: "MP1 −15 %", process: "CV process −15 %", emballage: "emballage −20 %"}
+    Cronos: {matiere: "MP1 −15 %", process: "temps −20 %", emballage: "emballage −20 %"}
+
+# Catalogues : charge (€), immobilisation (€), heures consommées le mois du lancement par niveau [n1, n2, n3].
+# Dans le catalogue qualité du guide, « - - » signifie une HAUSSE.
+catalogue_qualite:
+  "Contrôle en fabrication":        {charge: 500,   immo: 5000,  heures: [35, 35, 35],    effets: "rebuts −20 %, temps +5 %, retours −20 %"}
+  "Poka Yoké":                      {charge: 0,     immo: 20000, heures: [0, 50, 0],      effets: "rebuts −25 %, temps +8 %, retours −30 %"}
+  "KAIZEN":                         {charge: 1500,  immo: 0,     heures: [100, 100, 50],  effets: "CV prod −3 %"}
+  "AMDEC":                          {charge: 2500,  immo: 0,     heures: [0, 300, 100],   effets: "rebuts −15 %, retours −20 %"}
+  "Benchmarking":                   {charge: 3000,  immo: 0,     heures: [0, 0, 200],     effets: "CV prod −4 %"}
+  "Plan d'expériences":             {charge: 2000,  immo: 0,     heures: [150, 100, 150], effets: "process −5 %, matières −5 %"}
+  "QFD":                            {charge: 10000, immo: 0,     heures: [50, 100, 150],  effets: "CV prod −5 %, matières −3 %, temps −3 %"}
+  "Analyse de la valeur":           {charge: 4000,  immo: 0,     heures: [0, 80, 80],     effets: "matières −6 %, temps −5 %"}
+  "Certification":                  {charge: 2000,  immo: 8000,  heures: [200, 50, 50],   effets: "process +3 %, retours −20 %"}
+  "Contrôle réception/expédition":  {charge: 1000,  immo: 10000, heures: [200, 150, 50],  effets: "rebuts −10 %, retours −25 %"}
+  "MSP":                            {charge: 2000,  immo: 17000, heures: [150, 100, 50],  effets: "rebuts −30 %, process −5 %, temps +4 %, retours −10 %"}
+  "5S":                             {charge: 1200,  immo: 5000,  heures: [50, 20, 20],    effets: "CV prod −4 %, temps −5 %"}
+  "KANBAN":                         {charge: 1500,  immo: 20000, heures: [70, 70, 70],    effets: "process −4 %, matières −4 %, temps −3 %"}
+  "AQF":                            {charge: 3000,  immo: 0,     heures: [0, 50, 50],     effets: "rebuts −10 %, matières −4 %"}
+
+catalogue_environnement:
+  "Campagne d'affichage":           {charge: 2500,  immo: 0,     effets: "taxe −10 %"}
+  "ISO 14000":                      {charge: 8000,  immo: 15000, effets: "taxe −30 %"}
+  "Maîtrise de l'énergie":          {charge: 3000,  immo: 0,     effets: "taxe −5 %"}
+  "Anti-pollution":                 {charge: 0,     immo: 30000, effets: "taxe −20 %"}
+  "Bornes de recyclage":            {charge: 1000,  immo: 5000,  effets: "taxe −8 %"}
+  "Label environnement":            {charge: 7000,  immo: 0,     effets: "taxe −10 %"}
+  "Isolation, normes minimales":    {charge: 500,   immo: 5000,  effets: "taxe −7 %"}
+  "Isolation, énergie passive":     {charge: 1000,  immo: 25000, effets: "taxe −25 %"}
+  "Étude d'impact":                 {charge: 4000,  immo: 0,     effets: "taxe −5 %"}
+  "Nuisances sonores":              {charge: 2000,  immo: 0,     effets: "taxe −3 %"}
+  "Partenariat déchets":            {charge: 1000,  immo: 10000, effets: "taxe −12 %"}
+  "Panneaux solaires":              {charge: 800,   immo: 20000, effets: "taxe −20 %"}
+  "Éolienne":                       {charge: 500,   immo: 40000, effets: "taxe −40 %"}
+  "Containers de tri":              {charge: 1000,  immo: 10000, effets: "CV environnement −5 %"}
+  "Composants recyclables":         {charge: 5000,  immo: 0,     effets: "CV environnement −8 %"}
+  "Récupération des consommables":  {charge: 2000,  immo: 15000, effets: "CV environnement −6 %"}
+  "Retour fin de vie":              {charge: 1500,  immo: 25000, effets: "CV environnement −4 %"}
+  "Procédures déchets":             {charge: 3000,  immo: 0,     effets: "CV environnement −3 %"}
+
+catalogue_maintenance:
+  "Mise en place de la TPM":                       {charge: 3000, immo: 0,     heures: [50, 50, 50]}
+  "Formation à l'entretien courant":               {charge: 500,  immo: 0,     heures: [30, 0, 0]}
+  "Méthode SMED":                                  {charge: 1000, immo: 5000,  heures: [50, 100, 0]}
+  "Planning de maintenance préventive":            {charge: 1000, immo: 0,     heures: [0, 0, 20]}
+  "Arrêt machine pour entretien intensif":         {charge: 1000, immo: 8000,  heures: [150, 150, 150]}
+  "Suspension production pour entretien régulier": {charge: 500,  immo: 6000,  heures: [80, 80, 80]}
+  "Stock tampon de pièces de rechange":            {charge: 2000, immo: 0,     heures: [50, 0, 0]}
+  "Étude et suivi du temps de panne":              {charge: 1000, immo: 0,     heures: [0, 100, 0]}
+  "Remplacement des pièces d'usure":               {charge: 500,  immo: 10000, heures: [0, 30, 70]}
+  "Système de télémaintenance":                    {charge: 1000, immo: 15000, heures: [50, 50, 100]}
+  "Redondances sur les systèmes critiques":        {charge: 1500, immo: 10000, heures: [150, 50, 0]}
+
+catalogue_hygiene_securite:
+  "Audit d'inspection de la machine":              {charge: 3000, immo: 0,     heures: [50, 100, 150], cible: machine}
+  "Nettoyage des postes de travail":               {charge: 500,  immo: 0,     heures: [50, 50, 50],   cible: machine}
+  "Amélioration de l'ergonomie des postes":        {charge: 1000, immo: 10000, heures: [100, 100, 70], cible: machine}
+  "Prévention des risques auditifs":               {charge: 2000, immo: 5000,  heures: [20, 40, 60],   cible: machine}
+  "Vérification des organes":                      {charge: 3000, immo: 0,     heures: [0, 100, 0],    cible: machine}
+  "Équipement de la machine":                      {charge: 0,    immo: 12000, heures: [100, 50, 0],   cible: machine}
+  "Campagne d'affichage sécurité":                 {charge: 1000, immo: 0,     heures: [10, 40, 0],    cible: personnel}
+  "Réhabilitation des vestiaires":                 {charge: 0,    immo: 20000, heures: [0, 0, 0],      cible: personnel}
+  "Visite médicale":                               {charge: 2000, immo: 0,     heures: [50, 50, 50],   cible: personnel, obligatoire_avant_mois: 3}
+  "Plan d'évacuation incendie":                    {charge: 1500, immo: 0,     heures: [30, 20, 0],    cible: personnel, obligatoire_avant_mois: 3}
+  "Achat d'EPI":                                   {charge: 8000, immo: 0,     heures: [100, 0, 0],    cible: personnel}
+  "Formation à la sécurité":                       {charge: 1500, immo: 0,     heures: [100, 100, 100],cible: personnel}
+  "Plan de circulation de l'entrepôt":             {charge: 1000, immo: 0,     heures: [50, 0, 0],     cible: personnel}
+  "Indicateurs de suivi":                          {charge: 4000, immo: 0,     heures: [100, 50, 20],  cible: personnel}
+  "Document Unique":                               {charge: 4000, immo: 0,     heures: [80, 80, 80],   cible: personnel, obligatoire_avant_mois: 3}
+  "Espace de détente":                             {charge: 500,  immo: 5000,  heures: [0, 0, 0],      cible: personnel}
+  "Encouragement à la mobilité":                   {charge: 300,  immo: 2000,  heures: [0, 0, 0],      cible: personnel}
+
+fournisseurs:   # conditions au 1er février 2021 (prix indice 100, €/kg)
+  MicroTec:       {composants: 20, polymere: null, livraison_mois: 1, paiement: comptant}
+  Sigma:          {composants: 18, polymere: 5,    livraison_mois: 2, paiement: 30 jours}
+  Baillor:        {composants: null, polymere: 6,  livraison_mois: 1, paiement: comptant}
+  Hainaut Stocks: {composants: 22, polymere: 7,    livraison_mois: 1, paiement: comptant, note: "PME régionale, la plus engagée RSE"}
+
+situation_janvier_2021:
+  operateurs: {n1: 10, n2: 10, n3: 15}
+  techniciens_encadrement: {n1: 2, n2: 2, n3: 0}      # capacité 2×10 + 2×15 = 50 opérateurs
+  techniciens_rd: {n1: 1, n2: 1, n3: 0}               # budget R&D 15 000 €/mois
+  commerciaux: {n1: 1, n2: 1, n3: 0}
+  salaires: {operateur: 1400, technicien: 2000, commercial: 1500}
+  budget_ce_pct: 3
+  climat_social_pct: 67
+  niveau_securite_pct: 69
+  machines: {nombre: 3, disponibilites_pct: [47, 75, 85], achat_en_cours: "1 machine commandée en janvier, livrée et payée en mars"}
+  temps_ouverture_h: {n1: 1500, n2: 1500, n3: 2250}
+  temps_induit_h: 940          # H&S 150, maintenance 240, pannes 287, accidents/absences 263
+  temps_net_h: 3663
+  temps_consomme_h: 3660       # atelier saturé (99,9 %)
+  production: {Eos: 2960, Orion: 70}
+  sous_traitance_achetee: {Eos: 1000}
+  ventes: {Eos: 3500, Orion: 64}
+  stocks_fin: {Eos: 1901, Orion: 32, composants_kg: 3212, polymere_kg: 458}
+  commandes_janvier_livrees_fevrier: {composants_kg: 5000, polymere_kg: 3000}
+  resultat: -11062
+  ca: 377700
+  budget_T1: {ca: 1230000, resultat_courant: -60000}

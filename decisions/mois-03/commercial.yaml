@@ -1,0 +1,20 @@
+statut: brouillon
+ventes_prevues:              # unités, mois courant
+  Eos:    {store: null, web: null, export: null}
+  Orion:  {store: null, web: null, export: null}
+  Cronos: {store: null, web: null, export: null}
+ventes_prevues_suivantes:    # totaux tous marchés pour m+1 et m+2
+  Eos: [null, null]
+  Orion: [null, null]
+  Cronos: [null, null]
+prix:                        # € TTC catalogue × indice de zone
+  Eos:    {store: null, web: null, export: null}
+  Orion:  {store: null, web: null, export: null}
+  Cronos: {store: null, web: null, export: null}
+delais_paiement: {store: null, web: null, export: null}   # comptant | 30 | 45 | 60
+commerciaux_par_marche: {store: null, web: null, export: null}
+taux_commission_pct: null
+publicite: []                # - {action: "…", produit: "…", marche: "…", cout: 0}
+etudes: []                   # - {etude: "État des innovations", cout: 0}   (livrées le mois suivant)
+transporteur: null
+notes: null

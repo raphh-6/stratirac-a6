@@ -1,0 +1,11 @@
+statut: brouillon
+tresorerie_debut: null
+decouvert_autorise: 0
+encaissements_prevus: null       # total du mois (ventes encaissées, escompte, emprunts, cessions)
+decaissements_prevus: null       # total du mois (matières, salaires, charges, investissements, taxe…)
+investissements_finances: []     # - {objet: "Brevet Eos matière", montant: 30000, financement: fonds_propres}  (emprunt | animateur | fonds_propres)
+emprunts: []                     # - {montant: 80000, duree_mois: 36, objet: "machine"}
+escompte: 0
+placements: 0
+ratio_endettement_prevu_pct: null
+notes: null

@@ -1,0 +1,19 @@
+statut: brouillon
+allure_pct: 85
+machines:
+  nombre_en_service: 4      # 3 machines + celle commandée en janvier, livrée en mars (à confirmer)
+  disponibilites_pct: [47, 75, 85, 100]   # janvier + machine neuve, à mettre à jour
+  achats: 0                  # commandées ce mois (livrées et payées dans 2 mois)
+  prix_unitaire: 100000
+  cessions: 0
+pannes_absences_estimees_h: 550   # janvier : pannes 287 h + accidents/absences 263 h
+stock_initial: {Eos: null, Orion: null, Cronos: null}
+plan_production: {Eos: null, Orion: null, Cronos: null}
+sous_traitance_achat: {Eos: 0, Orion: 0, Cronos: 0}       # produits achetés à des concurrents
+ventes_prevues_utilisees: {Eos: null, Orion: null, Cronos: null}   # doit égaler les totaux du Commercial
+maintenance: []              # - {action: "Mise en place de la TPM", machine: "2226"}  (heures et coûts lus dans le catalogue)
+matieres:
+  composants: {stock_initial_kg: null, livraisons_du_mois_kg: null}
+  polymere:   {stock_initial_kg: null, livraisons_du_mois_kg: null}
+commandes_matieres: []       # - {matiere: composants, fournisseur: MicroTec, kg: 0, prix_kg: 20, mois_livraison: 4, mois_paiement: 4}
+notes: null
