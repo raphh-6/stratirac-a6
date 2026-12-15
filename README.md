@@ -32,7 +32,7 @@ Les noms d'actions (qualité, environnement, maintenance, hygiène et sécurité
 - **Prix** : prix inférieur au coût variable de production.
 - **Calendrier** : Export avant avril, Orion sur le Web, actions H&S obligatoires avant fin mars, taxe environnement du trimestre.
 - **Argent** : budget R&D (techniciens R&D) utilisé ou perdu, budgets du trimestre (Contrôle de gestion), immobilisations prévues par les pôles mais absentes du plan de la Finance, trésorerie de fin de mois, endettement.
-- **Veille** : « État des innovations » commandé avant une décision de brevet.
+- **Veille** : « État des innovations » commandé chaque mois (surveillance des concurrents ; pas obligatoire pour déposer un brevet).
 
 Les calculs d'heures sont des **estimations** tirées des guides, pas le moteur du jeu. Une valeur de jeu différente l'emporte toujours.
 

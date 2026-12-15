@@ -16,6 +16,6 @@ commerciaux_par_marche: {store: null, web: null, export: null}
 taux_commission_pct: null
 publicite: []                # - {action: "…", produit: "…", marche: "…", cout: 0}
 etudes:                      # livrées le mois suivant
-  - {etude: "État des innovations", cout: 1000}   # demandé par Progrès : obligatoire avant le brevet de mars
+  - {etude: "État des innovations", cout: 1000}   # demandé par Progrès : veille sur les brevets des concurrents (non commandé finalement)
 transporteur: null
 notes: null

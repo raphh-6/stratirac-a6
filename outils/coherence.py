@@ -367,7 +367,7 @@ def analyser(dossier: Path, P: dict) -> Rapport:
     etudes_mois = [norm(e.get("etude", "")) for e in com.get("etudes") or []]
     if any(norm(pi.get("decision", "")) in ("brevet", "exploitation") for pi in prg.get("propriete_industrielle") or []):
         if not any("innovation" in e for e in etudes_prec):
-            R.add("ATTENTION", "Progrès / Commercial", "Décision de propriété industrielle sans « État des innovations » commandé le mois précédent : risque de contrefaçon non vérifié.")
+            R.add("ATTENTION", "Progrès / Commercial", "Décision de propriété industrielle sans « État des innovations » commandé le mois précédent : possible (l'étude n'est pas obligatoire), mais on ne sait pas si l'innovation est déjà « connue » ou exploitée par un concurrent.")
     if not any("innovation" in e for e in etudes_mois):
         R.add("ATTENTION", "Commercial / Progrès", "« État des innovations » non commandé ce mois-ci : le pôle Progrès n'aura pas la veille du mois prochain.")
 

@@ -6,7 +6,7 @@ statut: brouillon
 rd:
   - {produit: Eos, theme: matiere, budget: 5000}     # 50 % -> 100 %, comme les 5 autres équipes : course au brevet en mars
   - {produit: Cronos, theme: process, budget: 10000} # 0 % -> 67 % ; fini en mars (5 k€), aucune équipe n'y a commencé
-propriete_industrielle: []   # mars : brevet matière Eos (30 k€) dès l'ouverture, si l'État des innovations le permet
+propriete_industrielle: []   # mars : brevet matière Eos (30 k€) dès l'ouverture (page Innovation, choix « Br. »)
 qualite:
   - {action: "Analyse de la valeur", produit: Eos}
   - {action: "5S", produit: Eos}
