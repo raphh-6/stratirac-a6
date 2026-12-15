@@ -31,6 +31,7 @@ Ce fichier s'adresse aux IA (Claude, ChatGPT, Copilot, Cursor…) qui consultent
 - **Toujours vérifier le mois en cours** sur le site du jeu (« Cycle 2-1 » = mois 2, période 1) plutôt que de le déduire du calendrier.
 - **R&D** : un seul thème (matière, process, emballage) par produit et par mois. Le budget vient des techniciens R&D (5 k€, 10 k€ ou 20 k€ selon le niveau) et **le budget non dépensé est perdu**.
 - **Brevet** : 30 k€, amorti sur 10 ans, déposé sur la page **Innovation** (choix « Br. ») le mois qui suit la fin d'une recherche. C'est la première équipe qui dépose qui gagne. L'« État des innovations » (1 k€, livré le mois suivant) **n'est pas obligatoire** pour déposer : il sert à surveiller les concurrents et seul il prouve une contrefaçon. Si une équipe a déjà exploité l'innovation sans brevet, elle est « connue » et le dépôt échoue (guide « Gestion des innovations »).
+- **Piège du site** : sur la page Innovation, les choix « Br. » et « Expl. » s'affichent **même si la recherche n'est pas terminée**. Avant de proposer un brevet, vérifier que l'avancement est à **100 %** dans le « Portefeuille PI » du dernier dossier mensuel. En mars, un dépôt a été refusé pour cette raison (matière de l'Eos à 50 %).
 - **Catalogue qualité** : une case « - - » signifie une **hausse**, pas une baisse (4 actions augmentent un coût ou un temps).
 - **Actions qualité** : 3 au maximum par mois. Elles consomment des heures le mois de leur lancement.
 - **Environnement** : 3 actions au maximum par mois. La taxe (20 k€ par trimestre) se paie aux mois 1, 4, 7 et 10.
