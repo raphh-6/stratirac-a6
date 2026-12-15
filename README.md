@@ -2,6 +2,8 @@
 
 Dépôt de travail de l'équipe : une fiche par pôle, les décisions de chaque mois au format YAML et un contrôle automatique de cohérence entre les pôles.
 
+Vous êtes une IA ? Lisez d'abord [AGENTS.md](AGENTS.md).
+
 ## Organisation
 ```
 poles/                  fiches de synthèse : rôle, décisions, règles chiffrées, informations à échanger
