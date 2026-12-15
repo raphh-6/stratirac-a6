@@ -1,0 +1,18 @@
+statut: brouillon
+# Proposition du pôle Progrès pour février (mois 2, cycle 2-1). Données relevées sur le site le 15/12.
+# Atelier saturé (3 660 h consommées sur 3 666 h utiles) : priorité aux actions qui libèrent du temps.
+# Budget R&D du mois : 15 000 € (1 technicien R&D N1 + 1 N2), perdu s'il n'est pas dépensé.
+# Règle : un seul thème de recherche par produit et par mois.
+rd:
+  - {produit: Eos, theme: matiere, budget: 5000}     # 50 % -> 100 %, comme les 5 autres équipes : course au brevet en mars
+  - {produit: Cronos, theme: process, budget: 10000} # 0 % -> 67 % ; fini en mars (5 k€), aucune équipe n'y a commencé
+propriete_industrielle: []   # mars : brevet matière Eos (30 k€) dès l'ouverture, si l'État des innovations le permet
+qualite:
+  - {action: "Analyse de la valeur", produit: Eos}
+  - {action: "5S", produit: Eos}
+  - {action: "QFD", produit: Eos}
+environnement:
+  - {action: "Composants recyclables", produit: Eos}
+  - {action: "Campagne d'affichage"}
+  - {action: "Éolienne"}      # à valider avec la Finance (40 k€ d'immobilisation, financement par l'animateur ?)
+notes: "Fiche détaillée : https://claude.ai/artifact/DuGdxUkkXc7GxHsyXYJ5Lr — besoin du Commercial : commander l'« État des innovations » (1 k€) ce mois-ci."

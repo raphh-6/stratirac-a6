@@ -1,12 +1,12 @@
 statut: brouillon
 allure_pct: 85
 machines:
-  nombre_en_service: 4      # 3 machines + celle commandée en janvier, livrée en mars (à confirmer)
-  disponibilites_pct: [47, 75, 85, 100]   # janvier + machine neuve, à mettre à jour
+  nombre_en_service: 3      # site : 3 machines (2226, 2227, 2228) ; la 4e arrive en mars
+  disponibilites_pct: [47, 75, 85]   # disponibilité moyenne 69 % (site)
   achats: 0                  # commandées ce mois (livrées et payées dans 2 mois)
   prix_unitaire: 100000
   cessions: 0
-pannes_absences_estimees_h: 550   # janvier : pannes 287 h + accidents/absences 263 h
+pannes_absences_estimees_h: 547   # mois précédent (site) : pannes 284 h + absentéisme 263 h
 stock_initial: {Eos: null, Orion: null, Cronos: null}
 plan_production: {Eos: null, Orion: null, Cronos: null}
 sous_traitance_achat: {Eos: 0, Orion: 0, Cronos: 0}       # produits achetés à des concurrents

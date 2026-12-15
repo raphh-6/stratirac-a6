@@ -9,7 +9,7 @@ poles/                  fiches de synthèse : rôle, décisions, règles chiffr�
 donnees/parametres.yaml  règles et catalogues du jeu (produits, capacités, délais, actions…)
 decisions/
   _modele/               un fichier vierge par pôle
-  mois-03/               décisions du mois 3 (mars), un fichier par pôle + RAPPORT_coherence.md
+  mois-02/               décisions du mois 2 (février), un fichier par pôle + RAPPORT_coherence.md
 outils/coherence.py      contrôle de cohérence
 ```
 
@@ -38,9 +38,9 @@ Les calculs d'heures sont des **estimations** tirées des guides, pas le moteur 
 ```
 pip install -r requirements.txt
 python outils/coherence.py            # dernier mois
-python outils/coherence.py mois-03    # un mois précis
+python outils/coherence.py mois-02    # un mois précis
 ```
 
 ## Liens
 - Documents officiels du jeu : à garder en local (non publiés ici).
-- Fiche de décision du pôle Progrès (mars) : https://claude.ai/artifact/DuGdxUkkXc7GxHsyXYJ5Lr (page privée tant qu'elle n'est pas partagée)
+- Fiche de décision du pôle Progrès (février) : https://claude.ai/artifact/DuGdxUkkXc7GxHsyXYJ5Lr (page privée tant qu'elle n'est pas partagée)

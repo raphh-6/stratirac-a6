@@ -3,8 +3,8 @@
 
 Usage :
     python outils/coherence.py                 # dernier dossier decisions/mois-XX
-    python outils/coherence.py mois-03         # un mois précis
-    python outils/coherence.py mois-03 --sans-fichier   # n'écrit pas RAPPORT_coherence.md
+    python outils/coherence.py mois-02         # un mois précis
+    python outils/coherence.py mois-02 --sans-fichier   # n'écrit pas RAPPORT_coherence.md
 
 Le rapport classe chaque constat en BLOQUANT (à corriger avant la saisie),
 ATTENTION (à vérifier ou à arbitrer) ou INFO. Les calculs d'heures reprennent

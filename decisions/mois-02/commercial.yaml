@@ -15,6 +15,7 @@ delais_paiement: {store: null, web: null, export: null}   # comptant | 30 | 45 |
 commerciaux_par_marche: {store: null, web: null, export: null}
 taux_commission_pct: null
 publicite: []                # - {action: "…", produit: "…", marche: "…", cout: 0}
-etudes: []                   # - {etude: "État des innovations", cout: 0}   (livrées le mois suivant)
+etudes:                      # livrées le mois suivant
+  - {etude: "État des innovations", cout: 1000}   # demandé par Progrès : obligatoire avant le brevet de mars
 transporteur: null
 notes: null
